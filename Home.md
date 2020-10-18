@@ -15,6 +15,8 @@ url da postagem: https://nidesai.wordpress.com/2014/03/05/a-note-on-handling-aut
 
 ## Configuração do Android studio com o opencv sdk 3.4.3:
 <ol>
+
+link: https://www.youtube.com/watch?v=VRLfzi5bdJs&list=PLF0BIlN2vd8uFaeuIn6OBnxfXMBXnGAI_
 <li>Importar a pasta java</li>
 <li>Alterar as versões dos argumentos compileSdkVersion  e buildToolsVersion no arquivo build.gradle da biblioteca do opencv
 para a que consta no arquivo build.gradle do app.</li>
